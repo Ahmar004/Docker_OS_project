@@ -1,0 +1,4 @@
+# requirements.txt
+# List any EXTRA apt packages your code needs beyond the Dockerfile defaults.
+# Leave blank (or with comments only) if nothing extra is required.
+# ncurses, pthread, rt are all included in the default Dockerfile.

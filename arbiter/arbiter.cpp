@@ -553,9 +553,15 @@ int main(){
     wenemy = newwin(half_r,    GCOLS-half_c, 0,      half_c);
     winv   = newwin(half_r,    half_c,      half_r, 0);
     wlog   = newwin(half_r,    GCOLS-half_c, half_r, half_c);
+    
+    
     // input overlay: centered, 50 wide, 20 tall
-    int iw=GCOLS-4, ih=ROWS/2;
-    winput = newwin(ih, iw, ROWS/4, 2);
+    int iw=GCOLS-4, ih=ROWS/4 + 1;
+
+    //winput = newwin(ih, iw, ROWS/4, 2);   //the previous one, was taking input in the center of screen...
+    
+    // trying to fix the overlapping issue in terminal output here by setting up the input tab so that it does not block anything...
+    winput = newwin(ih, iw, ROWS/4 - 1, 2);     // for testing...
 
     // party size prompt before forking
     clear();
